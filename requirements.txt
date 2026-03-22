@@ -1,0 +1,7 @@
+pyTelegramBotAPI
+google-generativeai
+pillow
+qrcode
+gTTS
+PyPDF2
+requests
